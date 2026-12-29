@@ -105,7 +105,7 @@ app/src/main/
     │   ├── ic_bluetooth.xml             # VectorDrawable 纯白蓝牙图标
     │   ├── ic_wifi.xml                  # VectorDrawable 纯白 Wi-Fi 图标
     │   ├── ic_lock.xml                  # VectorDrawable 纯白锁屏宫格图标
-    │   ├── ic_mercedes_logo.xml         # VectorDrawable 银白/纯白奔驰三叉星徽
+    │   ├── ic_mercedes_logo.png         # 透明底金属银三叉星徽
     │   ├── bg_app_tile.xml              # 深灰圆角卡片背景 (#1C1C1C + 1dp #2E2E2E 描边)
     │   └── dot_indicator_*.xml          # 底部极简分页圆点指示器
     └── layout/
@@ -119,7 +119,7 @@ app/src/main/
 
 ### 2.3 页面一：默认锁屏待机页（Lock Screen）详细设计
 
-![默认锁屏待机页高保真 UI 设计图](assets/lock_screen_ui.jpg)
+![默认锁屏待机页高保真 UI 设计图](assets/lock_screen.png)
 
 #### 视觉与布局约束（防时钟跳动 + 右侧 Logo 绝对定死）
 
@@ -135,7 +135,7 @@ app/src/main/
 
     * 底部日期：`TextClock`，`format24Hour="yyyy年MM月dd日"`（可切换 `yyyy-MM-dd`），浅灰白 `#CCCCCC`，小号字体（`18sp~22sp`）。
 
-  * **右侧容器（奔驰 Logo）**：严格约束在 `startToEndOf="@id/guideline_center"`、`endToEndOf="parent"`、`topToTopOf="parent"`、`bottomToBottomOf="parent"`，**严禁与左侧任何 View 建立相对位置约束**。Logo 使用 `VectorDrawable` 银白/纯白极简风格，固定宽高比例（高度约为屏幕高度的 `42%~48%`，`scaleType="fitCenter"`），确保无论左侧文字或图标如何刷新，右侧 Logo 坐标绝对静止不动。
+  * **右侧容器（奔驰 Logo）**：严格约束在 `startToEndOf="@id/guideline_center"`、`endToEndOf="parent"`、`topToTopOf="parent"`、`bottomToBottomOf="parent"`，**严禁与左侧任何 View 建立相对位置约束**。Logo 使用[原始透明 PNG](assets/ic_mercedes_logo.png)，保留金属高光及阴影，禁用 tint 和重绘，固定宽高比例（高度约为屏幕高度的 `42%~48%`，`scaleType="fitCenter"`），确保无论左侧文字或图标如何刷新，右侧 Logo 坐标绝对静止不动。
 
 * **交互**：顶层 `LockScreenView` 设置全屏点击监听，轻触任意位置立即淡出隐藏（`View.GONE`），同时启动 30 秒无操作倒计时。
 

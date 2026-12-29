@@ -14,4 +14,6 @@ Minimalist Car Launcher 是为紫光展锐 SC9863A 车机设计的 Android 10 �
 
 按设计，车机冷启动或 ACC 唤醒后显示待机页。启动器在前台连续 30 秒无操作时自动返回待机页，使用其他应用时暂停计时。
 
-![锁屏待机页设计稿](assets/lock_screen_ui.jpg)
+![锁屏待机页设计稿](assets/lock_screen.png)
+
+右侧使用[金属银三叉星原图](assets/ic_mercedes_logo.png)（2048 × 2048，透明 PNG）。开发时按比例缩放，保留原色。
