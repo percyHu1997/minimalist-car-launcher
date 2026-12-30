@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">极简车载桌面</string>
+    <string name="lock_action">锁屏</string>
+    <string name="all_apps">全部应用</string>
+    <string name="add_app">添加</string>
+    <string name="status_bluetooth">蓝牙状态</string>
+    <string name="status_wifi">Wi-Fi 状态</string>
+    <string name="logo_desc">奔驰徽标</string>
+    <string name="edit_pin_to_first">置顶到首页</string>
+    <string name="edit_move_forward">向前移动一位</string>
+    <string name="edit_move_backward">向后移动一位</string>
+    <string name="edit_remove">从桌面移除</string>
+    <string name="all_apps_title">全部应用</string>
+    <string name="all_apps_empty">暂无可启动的应用</string>
+    <string name="add_apps_title">添加应用到桌面</string>
+    <string name="dialog_ok">确定</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="app_launch_failed">无法启动「%1$s」</string>
+    <string name="location_help">请在系统设置中开启定位并授予桌面精确位置权限</string>
+</resources>

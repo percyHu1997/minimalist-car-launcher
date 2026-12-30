@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 图标解码缓存尺寸：默认密度下 64dp，高密度屏（如 hdpi）为 96px -->
+    <dimen name="app_icon_size">64dp</dimen>
+    <dimen name="status_icon_size">26dp</dimen>
+    <dimen name="dot_size">8dp</dimen>
+    <dimen name="dot_margin">6dp</dimen>
+</resources>

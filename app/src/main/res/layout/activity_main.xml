@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/lock_screen_background">
+
+    <!-- 底层：六宫格应用启动器 -->
+    <include
+        android:id="@+id/launcher_view"
+        layout="@layout/view_launcher"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- 顶层：默认锁屏待机页 -->
+    <include
+        android:id="@+id/lock_screen_view"
+        layout="@layout/view_lock_screen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</FrameLayout>
