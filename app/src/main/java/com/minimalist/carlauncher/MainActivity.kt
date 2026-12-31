@@ -7,6 +7,7 @@ import android.provider.Settings
 import androidx.activity.result.contract.ActivityResultContracts
 import com.minimalist.carlauncher.monitor.GpsCourseMonitor
 import com.minimalist.carlauncher.ui.CompassView
+import com.minimalist.carlauncher.roads.RoadBackground
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
@@ -39,6 +40,7 @@ import com.minimalist.carlauncher.ui.LockScreenController
  */
 class MainActivity : AppCompatActivity() {
 
+    private lateinit var roads: RoadBackground
     private lateinit var gps: GpsCourseMonitor
     private val locationPermissions = registerForActivityResult(
         ActivityResultContracts.RequestMultiplePermissions()
@@ -115,7 +117,8 @@ class MainActivity : AppCompatActivity() {
 
     private fun setupLockScreen() {
         val compass = findViewById<CompassView>(R.id.compass)
-        gps = GpsCourseMonitor(this, compass::display)
+        roads = findViewById(R.id.road_background)
+        gps = GpsCourseMonitor(this, compass::display, roads::fix, roads::stale)
         compass.setOnClickListener { enterLauncher() }
         compass.setOnLongClickListener {
             val settings = if (!hasPreciseLocation()) {
@@ -204,6 +207,7 @@ class MainActivity : AppCompatActivity() {
         super.onPause()
         isActivityResumed = false
         gps.stop()
+        roads.stop()
         hasPaused = true
         // 退入后台或进入第三方应用，立即停止计时，严禁后台误锁屏
         inactivityTimer.stop()
@@ -277,6 +281,7 @@ class MainActivity : AppCompatActivity() {
         if (!isLockScreenVisible) return
         isLockScreenVisible = false
         gps.stop()
+        roads.stop()
         lockScreenView.animate()
             .alpha(0f)
             .setDuration(FADE_DURATION_MILLIS)

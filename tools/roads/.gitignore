@@ -1,0 +1,11 @@
+*.osm.pbf
+*.cache
+*.map
+*.class
+*.jar
+*.tmp
+*.part
+*.ways
+*.admin
+*.log
+*/

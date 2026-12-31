@@ -1,0 +1,2 @@
+keys='sh jiangsu zhejiang anhui tianjin beijing chongqing hainan ningxia macau hong_kong fujian jiangxi hubei hunan henan guangdong shandong hebei sichuan shaanxi guangxi heilongjiang jilin liaoning shanxi gansu qinghai yunnan guizhou inner_mongolia xinjiang tibet'.split()
+provinces=dict(zip(keys,[31,32,33,34,12,11,50,46,64,82,81,35,36,42,43,41,44,37,13,51,61,45,23,22,21,14,62,63,53,52,15,65,54]))

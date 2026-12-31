@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "coordtransform": "^2.2.0",
+    "opencc-js": "^1.4.2",
+    "taiwan-atlas": "^2021.9.20",
+    "topojson-client": "^3.1.0"
+  }
+}

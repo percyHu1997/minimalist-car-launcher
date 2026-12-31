@@ -11,8 +11,8 @@ android {
         applicationId = "com.minimalist.carlauncher"
         minSdk = 29
         targetSdk = 33
-        versionCode = 3
-        versionName = "2.1"
+        versionCode = 9
+        versionName = "2.7"
         ndk {
             abiFilters += "arm64-v8a"
         }
